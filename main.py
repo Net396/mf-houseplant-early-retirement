@@ -9,6 +9,8 @@ import os
 # Gemini suggested early retirement; I added the cat-sitter
 # contrast because specific neglect beats generic dryness,
 # and "forwarding address" gives the leaves a petty purpose.
+# Revision after running it: kept 142 chars, one sentence;
+# the joke lands faster without explaining the holiday.
 TEXT = (
     "You left a watering schedule for the cat-sitter and "
     "'good luck' for me, so I took early retirement and "
